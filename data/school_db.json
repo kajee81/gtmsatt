@@ -1,0 +1,68 @@
+{
+  "schoolInfo": {
+    "nameTamil": "கிளி/பரந்தன் அ.த.க பாடசாலை",
+    "nameEnglish": "Kn/Paranthan G.T.M School",
+    "shortName": "கிளி/பரந்தன் அ.த.க பாடசாலை",
+    "censusNumber": "10063",
+    "since": "1925",
+    "motto": "யாவர்க்கும் கல்வி",
+    "division": "கண்டாவளைக் கோட்டம்",
+    "zone": "கிளிநொச்சி வடக்கு வலயம்",
+    "gsDivision": "KN/44 பரந்தன்",
+    "phone": "0775269373",
+    "address": "பரந்தன், கிளிநொச்சி, இலங்கை",
+    "principalName": "M. KAJEEPAN (அதிபர்)",
+    "academicYear": "2026"
+  },
+  "students": [],
+  "teachers": [
+    {
+      "name": "திருமதி.வி.ஆனந்தகுமார்",
+      "gradeAssigned": "தரம் 1",
+      "phone": "074 048 4198",
+      "subject": "ஆரம்பப்பிரிவு",
+      "id": "t-1790775350487-64qq"
+    },
+    {
+      "name": "திருமதி.ரா.நவரட்ணம்",
+      "gradeAssigned": "தரம் 3",
+      "phone": "074 156 4736",
+      "subject": "ஆரம்பப்பிரிவு",
+      "id": "t-1790775483151-4zfc"
+    },
+    {
+      "name": "திருமதி.ஸ்ரீ.இன்பராஜன்",
+      "gradeAssigned": "தரம் 4",
+      "phone": "076 984 4447",
+      "subject": "ஆரம்ப்பபிரிவு",
+      "id": "t-1790775580378-63b3"
+    },
+    {
+      "name": "திருமதி.ரா.நவரட்ணம்",
+      "gradeAssigned": "தரம் 5",
+      "phone": "074 156 4736",
+      "subject": "ஆரம்பப்பரிவு",
+      "id": "t-1790775657507-cxdn"
+    }
+  ],
+  "gsDivisions": [
+    {
+      "code": "KN/44",
+      "name": "பெரியபரந்தன்",
+      "zone": "கண்டாவளை",
+      "officerName": "திரு.அஜித்குமார்",
+      "officerPhone": "0773578121",
+      "id": "gs-1790775839558-y8pu"
+    },
+    {
+      "code": "KN/32",
+      "name": "உருத்திரபுரம் வடக்கு",
+      "zone": "கண்டாவளை",
+      "officerName": "திரு.சுகந்தன்",
+      "officerPhone": "0771300054",
+      "id": "gs-1790775893305-11mu"
+    }
+  ],
+  "attendanceRecords": [],
+  "lastUpdated": "2026-09-30T13:44:53.317Z"
+}

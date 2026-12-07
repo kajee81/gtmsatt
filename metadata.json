@@ -1,0 +1,6 @@
+{
+  "name": "கிளிபரந்தன் அ.த.க பாடசாலை - மாணவர் வரவு பதிவு",
+  "description": "கிளிபரந்தன் அரசினர் தமிழ் கலவன் பாடசாலை மாணவர் வரவு கண்காணிப்பு மற்றும் வகுப்பு, GS பிரிவு வாரியான பகுப்பாய்வு செயலி",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
